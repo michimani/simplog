@@ -1,5 +1,26 @@
 # Changelog
 
+## [v1.2.1](https://github.com/michimani/simplog/compare/v1.2.0...v1.2.1) - 2027-01-02
+
+### Upgrade notes
+
+Recent Hugo versions no longer bundle LibSass and have removed `languageCode`. If you use this theme with such a version (e.g. v0.173.1):
+
+- Install [Dart Sass](https://gohugo.io/functions/css/sass/#dart-sass) in both your local and CI/hosting environments, and make sure the `sass` command is in your `PATH`.
+- Rename `languageCode` to `locale` in your site configuration.
+
+### Changes
+
+- chore(deps): update dependency hugo to v0.167.0 by @renovate[bot] in https://github.com/michimani/simplog/pull/126
+- chore(deps): update dependency ubuntu to v26 by @renovate[bot] in https://github.com/michimani/simplog/pull/132
+- chore(deps): update dependency hugo to v0.168.0 by @renovate[bot] in https://github.com/michimani/simplog/pull/133
+- chore(deps): update node.js to v24.22.0 by @renovate[bot] in https://github.com/michimani/simplog/pull/134
+- chore(deps): update dependency hugo to v0.169.0 by @renovate[bot] in https://github.com/michimani/simplog/pull/139
+- chore(deps): update node.js to v24.22.2 by @renovate[bot] in https://github.com/michimani/simplog/pull/136
+- chore(deps): update node.js to v26 by @renovate[bot] in https://github.com/michimani/simplog/pull/140
+- chore(deps): update node.js to v26.15.1 by @renovate[bot] in https://github.com/michimani/simplog/pull/143
+- chore(deps): update dependency hugo to v0.173.1 by @renovate[bot] in https://github.com/michimani/simplog/pull/142
+
 ## [v1.2.0](https://github.com/michimani/simplog/compare/v1.1.4...v1.2.0) - 2026-09-23
 
 - chore(deps): update node.js to v24.20.0 by @renovate[bot] in https://github.com/michimani/simplog/pull/117
