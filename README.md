@@ -167,8 +167,9 @@ You can enable the `lastmod` front matter to show up as “(last updated \<date\
 ### Prerequisites
 
 - [Hugo Extended](https://gohugo.io/installation/) v0.150.1 or later
+- [Dart Sass](https://gohugo.io/functions/css/sass/#dart-sass), if your Hugo version no longer bundles LibSass (e.g. v0.173.1)
 
-CSS is generated from SCSS at build time by Hugo Extended's built-in SCSS processor. No Node.js tooling is required for CSS compilation.
+CSS is generated from SCSS at build time by Hugo. Recent Hugo versions require the `sass` command of Dart Sass to be available in your `PATH`.
 
 ### Using devcontainer (Recommended)
 
