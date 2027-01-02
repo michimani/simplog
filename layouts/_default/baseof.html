@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="{{ .Site.LanguageCode }}">
+<html lang="{{ if ge hugo.Version "0.158.0" }}{{ .Site.Language.Locale }}{{ else }}{{ .Site.LanguageCode }}{{ end }}">
 <head>
 	{{- partial "head.html" . -}}
 </head>

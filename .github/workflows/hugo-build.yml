@@ -23,6 +23,9 @@ jobs:
           hugo-version: "0.173.1"
           extended: true
 
+      - name: Setup Dart Sass
+        run: npm install -g sass-embedded@2.3.0
+
       - name: Build
         run: hugo --themesDir ../.. --theme simplog --minify
         working-directory: ./exampleSite

@@ -17,6 +17,9 @@ jobs:
           hugo-version: "0.173.1"
           extended: true
 
+      - name: Setup Dart Sass
+        run: npm install -g sass-embedded@2.3.0
+
       - name: Pre Build
         run: |
           mv config.toml config.toml.org
